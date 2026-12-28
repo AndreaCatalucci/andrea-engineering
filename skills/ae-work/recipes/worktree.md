@@ -1,7 +1,7 @@
 # Worktree
 
-Identify the requested starting revision and the code, plans, and local changes this task needs. Reuse an existing worktree only when it contains those inputs. Honor the requested ref; otherwise choose a revision containing the required code, using the repository default branch when sufficient.
+Honor the requested starting ref. Otherwise choose a revision containing the code this task needs, using the default branch when sufficient. Reuse an existing worktree only when it contains the required code, plans, and local changes.
 
-When a new worktree is needed, create a meaningfully named branch using the repository or host convention and a sibling worktree with plain Git. Attach an existing PR or branch ref directly.
+Create a new worktree as a sibling with plain Git, on a meaningfully named branch that follows the repository or host convention. Attach an existing PR or branch ref directly.
 
-Preserve original dirty files. Where required inputs are uncommitted, carry only those inputs into the isolated checkout using the available workflow. Verify the destination contains the intended revision and inputs before implementation. If that starting state cannot be reproduced, report the missing input or conflict instead of silently substituting another state.
+Leave the original dirty files untouched and carry over only the uncommitted inputs the task requires. Before implementing, verify the worktree contains the intended revision and inputs. If that starting state cannot be reproduced, report what is missing instead of substituting another state.

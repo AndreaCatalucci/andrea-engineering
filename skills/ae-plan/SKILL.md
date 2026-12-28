@@ -5,22 +5,13 @@ description: See how a settled solution lands in this codebase. Use for multi-st
 
 # Plan
 
-1. Read the request, relevant project lessons, and affected code until the current seams are visible.
-2. Name the desired outcome and the gap between that codebase and it.
-3. Identify choices whose wrong answer would cause meaningful rework. Resolve them from evidence, or ask one focused question when the user must decide. Leave the rest deferred.
-4. Use the fewest vertical slices that deliver observable behavior on existing seams. Start with a walking skeleton when no end-to-end path exists. Give each slice acceptance criteria and the cheapest meaningful verification. Name a spike only when its result could change the implementation.
-5. Write an Implementation Plan covering:
+Check `docs/solutions/` for relevant project lessons. Resolve choices whose wrong answer would cause meaningful rework, from evidence where possible or by asking one focused question. Defer the rest.
 
-- desired outcome;
-- relevant current codebase;
-- gap;
-- vertical delivery slices;
-- done criteria.
+Answer atomic work inline. Write multi-step work to one canonical Implementation Plan under `docs/plans/`, covering:
 
-Include a walking skeleton, technical bets or spikes, and deferred decisions only when they affect the work. Omit irrelevant sections rather than filling them with placeholders.
+- the desired outcome, the relevant current code, and the gap between them;
+- the fewest vertical slices that deliver observable behavior on existing seams, each with acceptance criteria and the cheapest meaningful verification;
+- done criteria;
+- **Architecture**, in every plan: current `docs/architecture/` references or `None`; intended boundary or relationship changes, or `No architecture change`; affected invariants; and artifacts `ae-work` must update or create. A material change may include a target Mermaid C4 diagram. Repository architecture artifacts keep describing verified current state.
 
-Every plan includes an Architecture section with current `docs/architecture/` references or `None`, intended boundary or relationship changes, affected invariants, and artifacts `ae-work` must update or create. State `No architecture change` when applicable. A material change may include a target Mermaid C4 diagram; repository architecture artifacts continue to describe verified current state.
-
-Answer atomic work inline. Write multi-step work to one canonical file under `docs/plans/`. Point to code and earlier artifacts rather than restating them.
-
-Before finishing, run the `unslop` skill.
+Start with a walking skeleton when no end-to-end path exists. Name a spike only when its result could change the implementation, and list deferred decisions only when they affect the work. Point to code and earlier artifacts rather than restating them.
