@@ -1,6 +1,6 @@
 # Andrea Engineering
 
-Nine engineering skills for Codex, Claude Code, and Grok Build.
+Nine engineering skills and one writing skill for Codex, Claude Code, and Grok Build, tuned for GPT-6.3 Astra and Claude Opus 5.6.
 
 | Skill | Purpose |
 |---|---|
@@ -13,6 +13,7 @@ Nine engineering skills for Codex, Claude Code, and Grok Build.
 | `ae-review` | Report material problems; use independent perspectives when requested or useful. |
 | `ae-ship` | Commit, push, open or update PRs, and monitor them. |
 | `ae-learn` | Capture a lesson when the trajectory changes, or garden existing ones. |
+| `unslop` | Keep prose for other readers accurate, consistent, and limited to what they need. |
 
 Reach for the skill that matches the current question. A problem with no solution starts at `ae-ideate`. A solution direction to open up starts at `ae-explore`. A settled solution starts at `ae-plan`, which writes an Implementation Plan under `docs/plans/`. A trivial change can start at `ae-work`.
 
@@ -24,7 +25,7 @@ Invoke `ae-coordinate` explicitly for a large delivery. It turns user-defined sc
 
 Each chat needs its own approved preview; general autonomy does not authorize future chat creation. The user can also launch manually or defer. One chat may cover part of one plan or cohesive slices from several plans. The coordinator preserves packet IDs and presents newly unlocked prompts in the same response that reconciles their prerequisites.
 
-Choose the least expensive model likely to meet the acceptance criteria, accounting for retries and rework. New chats can use GPT-6 Luna, GPT-6.1 Terra, GPT-6.1 Sol, or GPT-6 Astra, with medium, high, or xhigh reasoning. Justify a premium model against the task. The [dispatch recipe](skills/ae-coordinate/recipes/dispatch.md#recommend-settings) covers task fit, effort, and API cost comparisons.
+Choose the least expensive model likely to meet the acceptance criteria, accounting for retries and rework. New chats can use GPT-6 Luna, GPT-6.1 Terra, GPT-6.2 Sol, or GPT-6.3 Astra, with medium, high, or xhigh reasoning. Justify a premium model against the task. The [dispatch recipe](skills/ae-coordinate/recipes/dispatch.md#recommend-settings) covers task fit, effort, and API cost comparisons.
 
 Verified current architecture lives as Mermaid C4 views under `docs/architecture/`, one Markdown file per view. Implementation Plans reference the starting views and describe their intended architecture delta. `ae-work` updates affected views with the implementation; `ae-coordinate` closes delivery only after the diagrams, code, plans, and evidence agree.
 
@@ -62,6 +63,8 @@ Natural language controls optional behavior. For example, asking `ae-work` for a
 ## Change a skill
 
 Edit its `skills/<name>/SKILL.md`. Keep the entrypoint focused and put branch-specific behavior in one plainly named file under `recipes/`.
+
+Write down only what the model cannot know or gets wrong without help: artifact paths and formats, approval gates, ownership boundaries, and stopping conditions. Leave out method the model already follows, such as planning, tracing code, or rechecking its work. Before adding a rule, run the task without it on Astra and Opus and confirm the failure. The vendor guides list current behavior worth steering: [GPT-6.3 Astra](https://developers.openai.com/api/docs/guides/latest-model) and [Claude Opus 5.6](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-6).
 
 ## License
 

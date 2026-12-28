@@ -17,8 +17,8 @@ Load another recipe only when the request actually crosses that boundary.
 
 3. For code, select the smallest set of perspectives that answers the review question, using the rules in `perspectives.md`, and name the trigger for each. Other recipes are one perspective each.
 4. Inspect directly unless independent review is requested or a separate reviewer would materially improve confidence. A delegated packet contains the target and baseline, intended behavior, question, perspective, constraints, evidence already gathered, and the report format below, with no inherited conversation. When a delegate fails or does not return, inspect that perspective directly and report that its independence was lost.
-5. Admit a finding only after tracing it from a triggering condition to a concrete consequence and checking callers, contracts, and existing coverage for counterevidence. For a diff, show that the change introduces or worsens the problem. Unverified concerns go under open questions. Merge findings that share a root cause. Style survives only when it hides a defect.
-6. Report in the format below. Review leaves the tree unchanged. When fixes are requested, apply them after the report through `ae-work`, then re-review the affected behavior. Posting to a PR and handling PR feedback belong to `ae-ship`. Wording fixes run the `unslop` skill.
+5. Admit a finding only after tracing it from a triggering condition to a concrete consequence and checking callers, contracts, and existing coverage for counterevidence. For a diff, show that the change introduces or worsens the problem. Unverified concerns go under open questions. Merge findings that share a root cause. Report style only when it hides a defect.
+6. Report in the format below. Review leaves the tree unchanged. When fixes are requested, apply them after the report through `ae-work`, then re-review the affected behavior. Posting to a PR and handling PR feedback belong to `ae-ship`.
 
 ## Report
 

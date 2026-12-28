@@ -2,11 +2,6 @@
 
 Use when the user explicitly asks for hands-off or end-to-end delivery.
 
-Determine the requested finish line: local implementation, commit, PR, or watched PR. Deployment belongs to the user.
+Take the work to the finish line the user requested: local implementation, commit, PR, or watched PR. Deployment belongs to the user. Create a plan first only when consequential requirements are unresolved.
 
-1. If consequential requirements are unresolved, create the smallest useful plan; otherwise begin work.
-2. Implement and verify the requested behavior using the core `ae-work` steps.
-3. Fix clear failures within scope. Product decisions, unsafe external changes, missing authority, and repeated non-convergence pause the run for user direction.
-4. Ship to the finish line the user requested. Monitor CI or feedback when included in the request.
-
-Keep progress updates focused on decisions, blockers, and the final state.
+A product decision, unsafe external change, missing authority, or repeated non-convergence pauses only the work that depends on it. Finish the rest, then report the exact decision needed.
